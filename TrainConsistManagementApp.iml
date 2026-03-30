@@ -1,11 +1,37 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<module type="JAVA_MODULE" version="4">
-  <component name="NewModuleRootManager" inherit-compiler-output="true">
-    <exclude-output />
-    <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
-    </content>
-    <orderEntry type="inheritedJdk" />
-    <orderEntry type="sourceFolder" forTests="false" />
-  </component>
-</module>
+import java.util.Scanner;
+
+// Abstract Calculator class
+abstract class Calculator {
+    // Abstract method
+    abstract int add(int a, int b);
+}
+
+// Adder class inheriting from Calculator
+class Adder extends Calculator {
+
+    // Implementing the add method
+    @Override
+    int add(int a, int b) {
+        return a + b;
+    }
+}
+
+// Solution class (main class)
+public class Solution {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        // Read two integers
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        // Create Adder object
+        Adder adder = new Adder();
+
+        // Call add method and print result
+        System.out.println(adder.add(a, b));
+
+        sc.close();
+    }
+}git add .git add .
